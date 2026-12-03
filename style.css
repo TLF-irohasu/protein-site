@@ -3,11 +3,11 @@ text-align: center;}
 
 h1{color: #245B91;font-size: 42px;font-weight: 900;
     letter-spacing: 2px;text-align: center;margin-bottom: 15px;}
-
+/*ヘッダー*/
 header{background-color: navy;color: white;padding: 20px;
 display: flex;justify-content: space-between;
 align-items: center;}
-
+/*メインビジュアル*/
 header h2{margin: 0;}
 
 nav{display: flex;gap: 25px;}
@@ -34,31 +34,34 @@ font-weight: 900;text-transform: capitalize;}
 .hero img{width: 250px;height: auto;display: block;margin: 0;
 border-radius: 50%;box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);}
 
+/*商品カード*/
 .product-container{display: grid;grid-template-columns: repeat(3,1fr);
 gap: 20px;}
 
-.product-card{background-color: white; padding: 30px;
+.product-card {background-color: white; padding: 30px;
 border-radius: 12px;text-align: center;
 box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);}
+
+.product-card a{display: inline-block;text-decoration: none;color: white;
+background-color: #245B91;padding: 10px 20px;border-radius: 8px;transition: 0.3s;}
 
 .product-card img {width: 100%;max-width: 280px;height: 280px;object-fit: cover;}
 
 .product-card button{background-color: #222;color: white;padding: 10px 20px;
 border: none;border-radius: 6px;cursor: pointer;transition: 0.3s;}
 
-.product-card button:hover{background-color: gray;transform: translateY(-3px) scale(1.05);}
+.product-card a:hover{background-color: gray;transform: translateY(-3px) scale(1.05);}
 
-.product-card button:active{transform: scale(0.95); background-color: red;}
+.product-card a:active{transform: scale(0.95); background-color: red;}
 
 .product-card{transition: 0.3s; }
 
 .product-card:hover{transform: translateY(-5px);box-shadow: 8px 20px 
     rgba(0, 0, 0, 0.15);}
 
-    @media(max-width: 600px){.product-container{grid-template-columns: 1fr;}}
-
-    @media (max-width: 600px)
-    {header{flex-direction: column;gap: 15px;padding: 15px;}}
+    /*スマホ用*/
+    @media (max-width: 600px){.product-container{grid-template-columns: 1fr;}
+    header{flex-direction: column;gap: 15px;padding: 15px;}}
     nav{gap:20px;}
     h1{font-size: 30px;}
     main{padding: 25px 15px;}
@@ -68,3 +71,15 @@ border: none;border-radius: 6px;cursor: pointer;transition: 0.3s;}
     .hero h3 {font-size: 24px;}
 
     .hero img {width: 180px;max-width: 100%;}
+
+    @media(min-width:900px){h1{font-size: 48px;}}
+/*商品詳細*/
+    #product-details{background-color:white ; padding: 40px 20px;margin: 40px auto;
+    max-width: 800px;border-radius: 12px;}
+
+.product-details h3{font-weight: 500; font-size: 18px;}
+
+.product-details{display: flex;align-items: center;gap: 30px;}
+.product-details img{width: 220px;height: auto;}
+
+html{scroll-behavior: smooth;}
