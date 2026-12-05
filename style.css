@@ -83,3 +83,7 @@ border: none;border-radius: 6px;cursor: pointer;transition: 0.3s;}
 .product-details img{width: 220px;height: auto;}
 
 html{scroll-behavior: smooth;}
+
+@media(max-width:600px){.product-details{flex-direction: column;gap: 20px;
+    text-align: center;}.product-details img{width: 160px;}
+    #product-details{margin:25px 12px ;padding: 30px 15px;}}
