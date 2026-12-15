@@ -97,3 +97,12 @@ html{scroll-behavior: smooth;}
     line-height: 2;color: #142B46; font-weight: 600;}
 
     .product-intro h2{font-size: 20px;letter-spacing: 3px;margin-bottom: 30px;}
+
+/*上まで戻る*/
+.back-to-top{position: fixed;bottom: 30px;right: 30px;background-color: #142B46;
+color: white;padding: 15px 20px;border-radius: 50%;text-decoration: none;
+transition: 0.3s;}
+
+.back-to-top:hover{transform: scale(1.2);color: black;background-color: gray;}
+
+.back-to-top:active{transform: scale(0.8);background-color:#41678f ;}
